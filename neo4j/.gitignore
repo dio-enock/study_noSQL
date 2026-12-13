@@ -1,0 +1,65 @@
+# ==========================================
+# Variáveis de Ambiente e Segredos
+# ==========================================
+.env
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+
+# ==========================================
+# Python e Ambientes Virtuais
+# ==========================================
+venv/
+env/
+.venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# Jupyter Notebooks (caso use para testes)
+# ==========================================
+.ipynb_checkpoints
+
+# ==========================================
+# VS Code e IDEs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Sistema Operacional (Linux/Mac/Windows)
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Neo4j / Docker (dados locais)
+# ==========================================
+# Ignora pastas locais de dados do banco, caso mude o docker-compose no futuro
+neo4j/infra/data/
+neo4j/infra/logs/
+neo4j/infra/import/

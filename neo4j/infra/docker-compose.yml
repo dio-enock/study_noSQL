@@ -1,0 +1,26 @@
+services:
+  neo4j:
+    image: neo4j:5-community
+    container_name: neo4j-graphrag
+    ports:
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt (driver Python)
+    volumes:
+      - ../data:/var/lib/neo4j/import   # seus CSVs ficam disponíveis aqui dentro
+      - neo4j_data:/data                # persistência do banco
+      - neo4j_logs:/logs
+    environment:
+      - NEO4J_AUTH=neo4j/test1234
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_dbms_security_allow__csv__import__from__file__urls=true
+      - NEO4J_dbms_directories_import=/var/lib/neo4j/import
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://localhost:7474"]
+      interval: 10s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
