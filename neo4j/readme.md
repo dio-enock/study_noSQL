@@ -5,7 +5,7 @@ Chatbot que responde perguntas de recrutadores sobre meu perfil profissional usa
 habilidades, certificações e publicações. Cada resposta é **rastreável a nós e
 relacionamentos** do grafo — a LLM não alucina porque só pode citar o que existe.
 
-![Demonstração]([neo4j/docs/05_graph.png](https://github.com/dio-enock/study_noSQL/blob/main/neo4j/docs/05_graph.png))
+![Demonstração](https://github.com/dio-enock/study_noSQL/blob/main/neo4j/docs/05_graph.png)
 
 ---
 
